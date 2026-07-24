@@ -1,0 +1,6 @@
+{
+  "name": "3D Animation Portfolio",
+  "description": "An interactive 3D portfolio showcase for a digital animator, featuring a custom 3D canvas, interactive perspective cards, and rich project galleries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
