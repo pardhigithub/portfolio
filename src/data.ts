@@ -1,11 +1,12 @@
 import { Project, Skill, Education, Testimonial } from './types';
+import Photo from "./assets/images/Photo.jpeg";
 
 export const PERSONAL_BIO = {
   name: "Anjali Pardhi",
   title: "Full Stack Developer",
   about: "I'm Anjali Pardhi, a B.Tech graduate (2025) and an aspiring Full Stack Developer passionate about building modern web applications. I work with React, Node.js, Express.js, JavaScript, and MySQL to create responsive and user-friendly solutions.My projects include a 3D Portfolio Website, a House Rental Management System with authentication and database integration, and other full-stack applications that showcase my skills in frontend, backend, and database development. I am eager to contribute to real-world projects while continuously improving my technical skills.",
   // photo: "/src/assets/images/designer_avatar_1784820654681.jpg",
-  photo: "/src/assets/images/Photo.jpeg",
+  photo: Photo,
   yearsOfExperience: 6,
   projectsCompleted: 42,
   clientSatisfaction: "100%",
